@@ -1,5 +1,5 @@
 .overflow-scroller {
-  --photo-size: 300px; /* Photo width. Height follows the aspect ratio. */
+  --photo-size: 450px; /* Photo width. Height follows the aspect ratio. */
   --progress-bar: auto; /* auto shows the scrollbar when needed, none hides it */
 
   display: grid;
