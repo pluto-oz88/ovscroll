@@ -1,0 +1,48 @@
+.overflow-scroller {
+  display: grid;
+  gap: 1rem;
+  grid-auto-flow: column;
+  grid-auto-columns: 300px;
+  overflow-x: auto;
+  /* overflow-y: hidden; */
+
+  scroll-snap-type: x mandatory;
+
+  & > * {
+    scroll-snap-align: center;
+    animation: scroller linear both;
+    animation-timeline: view(x);
+  }
+}
+
+.overflow-scroller.auto-scroll-active {
+  scroll-snap-type: none;
+}
+
+.overflow-scroller.auto-scroll-active > * {
+  animation: none;
+  transform-origin: center center;
+  will-change: transform, opacity, filter;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* @keyframes scroller {
+  0%,
+  100% {
+    opacity: 0.5;
+    scale: 0.5;
+  }
+  35%,
+  65% {
+    opacity: 1;
+    scale: 1;
+  }
+} */
