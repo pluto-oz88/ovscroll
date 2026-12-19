@@ -1,10 +1,13 @@
 .overflow-scroller {
+  --photo-size: 300px; /* Photo width. Height follows the aspect ratio. */
+  --progress-bar: auto; /* auto shows the scrollbar when needed, none hides it */
+
   display: grid;
   gap: 1rem;
   grid-auto-flow: column;
-  grid-auto-columns: 300px;
+  grid-auto-columns: var(--photo-size);
   overflow-x: auto;
-  /* overflow-y: hidden; */
+  scrollbar-width: var(--progress-bar);
 
   scroll-snap-type: x mandatory;
 
